@@ -47,3 +47,4 @@ vcf-schedule-x-demo/.vaadin-node-tasks.lock
 .classpath
 .project
 .idea
+*.iml
